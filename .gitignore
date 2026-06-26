@@ -44,6 +44,3 @@ Thumbs.db
 *.log
 .pyright/
 test-cases/
-
-# Linter
-pyproject.toml
